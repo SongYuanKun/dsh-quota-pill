@@ -13,11 +13,11 @@
 
 **收起状态 —— 小胶囊（默认）**
 
-![dsh-quota-pill 收起状态](docs/screenshot-collapsed.png)
+![dsh-quota-pill 收起状态](https://raw.githubusercontent.com/SongYuanKun/dsh-quota-pill/main/docs/screenshot-collapsed.png)
 
 **展开状态 —— 完整额度卡片**
 
-![dsh-quota-pill 展开状态](docs/screenshot-expanded.png)
+![dsh-quota-pill 展开状态](https://raw.githubusercontent.com/SongYuanKun/dsh-quota-pill/main/docs/screenshot-expanded.png)
 
 ## 特性
 
