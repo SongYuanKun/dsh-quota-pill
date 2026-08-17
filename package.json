@@ -1,0 +1,40 @@
+{
+  "name": "dsh-quota-pill",
+  "version": "0.2.0",
+  "description": "DeepSeek API quota widget for the dsh web GUI: collapsible pill with drag support — shows remaining DeepSeek API balance, today's consumption and current conversation cost. Fork of dsh-deepseek-quota with fold + drag UX.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
+    }
+  },
+  "keywords": [
+    "dsh",
+    "deepseek",
+    "deepseek-harness",
+    "plugin",
+    "quota",
+    "balance",
+    "web"
+  ],
+  "license": "MIT"
+}

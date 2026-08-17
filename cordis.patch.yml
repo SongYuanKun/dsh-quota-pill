@@ -1,0 +1,6 @@
+# dsh-quota-pill — DeepSeek API 额度（余额）折叠胶囊插件（dsh-deepseek-quota 的分支增强）。
+# Host half registers GET /api/deepseek-balance; the package also declares a
+# dsh.client web bundle that paints a draggable collapsible overlay widget.
+- insert:
+    - id: quota-pill
+      name: dsh-quota-pill
