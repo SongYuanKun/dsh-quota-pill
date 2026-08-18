@@ -1,6 +1,6 @@
 {
   "name": "dsh-quota-pill",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "DeepSeek API quota widget for the dsh web GUI: collapsible pill with drag support — shows remaining DeepSeek API balance, today's consumption and current conversation cost. Fork of dsh-deepseek-quota with fold + drag UX.",
   "type": "module",
   "main": "lib/index.js",
